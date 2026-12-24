@@ -6,4 +6,6 @@ int main(void) {
     scanf("%d", &number);
     printf("You entered: %d\n", number);
     return 0;
+
+Git korte pari naa."Push"
 }
