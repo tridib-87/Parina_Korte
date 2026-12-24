@@ -7,5 +7,5 @@ int main(void) {
     printf("You entered: %d\n", number);
     return 0;
 
-Git korte pari naa."Push"
+ami CSE valo lage naa.
 }
